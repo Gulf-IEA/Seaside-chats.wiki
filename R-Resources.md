@@ -1,1 +1,9 @@
-Add new resources!
+R
+[R for Excel Users (Lowndes & Horst](https://rstudio-conf-2020.github.io/r-for-excel/)
+GitHub
+Excuse me, do you have a moment to talk about version control?  (Bryan)
+[Git for Humans (Bartlett)](https://www.youtube.com/watch?v=eWxxfttcMts)
+[Happy Git with R (Bryan)](https://happygitwithr.com/)
+Quarto
+[Quarto Guide](https://quarto.org/docs/guide/)
+[Quarto Presentation Slides](https://quarto.org/docs/presentations/revealjs/demo/#/title-slide)
