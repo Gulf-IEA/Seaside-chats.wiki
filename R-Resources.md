@@ -3,7 +3,7 @@
 * [R for Excel Users (Lowndes & Horst](https://rstudio-conf-2020.github.io/r-for-excel/)
 # **GitHub**
 
-* Excuse me, do you have a moment to talk about version control?  (Bryan)
+* [Excuse me, do you have a moment to talk about version control?(Bryan)](https://peerj.com/preprints/3159/)
 * [Git for Humans (Bartlett)](https://www.youtube.com/watch?v=eWxxfttcMts)
 * [Happy Git with R (Bryan)](https://happygitwithr.com/)
 # **Quarto**
