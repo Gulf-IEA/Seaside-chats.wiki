@@ -1,7 +1,7 @@
 # **R**
 
 * [NMFS R Users Group](https://nmfs-opensci.github.io/NMFS-R-UG/)
-* [R for Excel Users (Lowndes & Horst](https://rstudio-conf-2020.github.io/r-for-excel/)
+* [R for Excel Users (Lowndes & Horst)](https://rstudio-conf-2020.github.io/r-for-excel/)
 
 # **GitHub**
 
