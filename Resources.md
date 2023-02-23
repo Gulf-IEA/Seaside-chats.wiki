@@ -12,3 +12,7 @@
 
 * [Quarto Guide](https://quarto.org/docs/guide/)
 * [Quarto Presentation Slides](https://quarto.org/docs/presentations/revealjs/demo/#/title-slide)
+
+# **NOAA Specific**
+* [NMFS Open Science Resource Book](https://nmfs-opensci.github.io/ResourceBook/)
+* [NMFS Openscapes](https://nmfs-openscapes.github.io/cohorts/)
