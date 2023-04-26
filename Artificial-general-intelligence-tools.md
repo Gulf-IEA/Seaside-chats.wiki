@@ -1,0 +1,1 @@
+This will be a running list of programs or websites for AGI tools that are specific to academic and research uses. Let us know if you have spotted some that aren't listed here!
