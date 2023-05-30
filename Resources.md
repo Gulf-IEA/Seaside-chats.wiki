@@ -12,6 +12,7 @@
 
 * [Quarto Guide](https://quarto.org/docs/guide/)
 * [Quarto Presentation Slides](https://quarto.org/docs/presentations/revealjs/demo/#/title-slide)
+* [Quarto for Academics (Quick HTML, RevealJS, Scientific Paper Overview)](https://www.youtube.com/watch?v=EbAAmrB0luA)
 
 # **NOAA Specific**
 * [NMFS Open Science Resource Book](https://nmfs-opensci.github.io/ResourceBook/)
